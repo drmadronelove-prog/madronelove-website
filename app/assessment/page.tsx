@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer"
 export const metadata = {
   title: "Assessment | Dr. Madrone Love, PsyD",
   description:
-    "Adult autism, ADHD, OCD, and PTSD assessment. Telehealth across California, no wait list, full written report included.",
+    "Adult autism, ADHD, OCD, PTSD, and general DSM-5 diagnostic assessment. Telehealth across California, no wait list, full written report included.",
 }
 
 const assessmentAreas = [
@@ -24,6 +24,10 @@ const assessmentAreas = [
   {
     name: "PTSD and trauma",
     body: "Assessment for post-traumatic stress in adults, including the long-running presentations that were never named as trauma at the time. Trauma and neurodivergence are routinely mistaken for each other, so this is assessed alongside the rest rather than in isolation.",
+  },
+  {
+    name: "General diagnostic assessment",
+    body: "A broad DSM-5 diagnostic assessment for adults who are not asking about one specific condition. You know something is off, you have been told different things by different people, or you have never had anyone look at the whole picture at once. We start from your actual history and symptoms rather than from a hypothesis, and the assessment goes where the evidence goes. Sometimes the answer is a diagnosis you had never considered; sometimes it is more than one; sometimes it is that no diagnosis fits and what you are dealing with is better explained another way. All three are real answers, and all three come with a report and recommendations.",
   },
 ]
 
@@ -64,33 +68,14 @@ const reportContents = [
   "Specific recommendations, including accommodations for work or school written in language an HR department will accept.",
 ]
 
-const pricing = [
-  {
-    name: "Autism or ADHD assessment",
-    price: "$2,400",
-    body: "A focused evaluation of one area: the consult, intake questionnaires, the full clinical interview, scoring and interpretation, the feedback session, and the comprehensive written report.",
-  },
-  {
-    name: "Combined autism and ADHD assessment",
-    price: "$3,200",
-    body: "For the many adults who are wondering about both. Assessing them together in one process gives a fuller and more accurate picture than two separate evaluations, and costs less than running them one after the other.",
-  },
-  {
-    name: "OCD assessment",
-    price: "$1,800",
-    body: "Diagnostic evaluation for OCD, including subtypes that involve no visible compulsions. Same structure, same written report.",
-  },
-  {
-    name: "PTSD assessment",
-    price: "$1,800",
-    body: "Diagnostic evaluation for post-traumatic stress, including presentations that have gone unrecognized for years. Same structure, same written report.",
-  },
-]
-
 const faqs = [
   {
     q: "How long does the whole thing take?",
     a: "Four to six weeks from first contact to final report. Where it lands in that range depends mostly on how quickly I can get the two collateral conversations scheduled. I do not keep a wait list, so I can usually get you in for a first appointment within two weeks.",
+  },
+  {
+    q: "What if I do not know what I am being assessed for?",
+    a: "That is a perfectly good reason to come in, and it is what the general diagnostic assessment is for. You do not need a hypothesis to bring me. Knowing that something is off and wanting an explanation is enough to start, and working out the question is part of the work rather than a prerequisite for it.",
   },
   {
     q: "Do I need a referral?",
@@ -139,7 +124,7 @@ export default function AssessmentPage() {
               Assessment
             </h1>
             <p className="mt-6 font-[var(--font-classic)] text-xl md:text-2xl font-light text-[var(--ink-light)]">
-              Adult autism, ADHD, OCD, and PTSD assessment. Assessing for difference, not deficit.
+              Adult autism, ADHD, OCD, PTSD, and general diagnostic assessment. Assessing for difference, not deficit.
             </p>
             <ul className="mt-10 flex flex-wrap gap-x-10 gap-y-3 text-xs font-medium tracking-[0.15em] uppercase text-[var(--ink-muted)]">
               <li>Telehealth across California</li>
@@ -240,6 +225,9 @@ export default function AssessmentPage() {
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                   Five meetings in all: two two-hour assessment sessions with you, two shorter conversations with people who know you, and a feedback session where I share the report. Four to six weeks from first contact to final report, depending mostly on how quickly the collateral conversations can be scheduled. I do not keep a wait list, so a first appointment is usually within two weeks.
                 </p>
+                <p className="mt-6 text-lg text-[var(--ink-light)] leading-relaxed">
+                  That is the shape of an autism or ADHD assessment. A general diagnostic assessment follows the same arc, but the measures and the number of interview hours are chosen once I know what we are looking at, and the collateral conversations are not always necessary. I tell you which applies to you on the consult.
+                </p>
 
                 <ol className="mt-12 space-y-10">
                   {steps.map((step) => (
@@ -304,25 +292,20 @@ export default function AssessmentPage() {
                 </h2>
               </div>
               <div className="lg:col-span-8">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Flat fees. You know the full cost before anything begins, and the written report is included at every price point rather than sold as an add-on.
-                </p>
-
-                <div className="mt-10 grid sm:grid-cols-2 gap-6">
-                  {pricing.map((item) => (
-                    <div key={item.name} className="fee-card p-8 flex flex-col">
-                      <h3 className="font-[var(--font-classic)] text-xl font-light text-[var(--ink)]">
-                        {item.name}
-                      </h3>
-                      <p className="mt-2 font-[var(--font-classic)] text-3xl font-light text-[var(--gold)]">
-                        {item.price}
-                      </p>
-                      <p className="mt-4 text-base text-[var(--ink-light)] leading-relaxed">
-                        {item.body}
-                      </p>
-                    </div>
-                  ))}
+                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                  <p className="font-[var(--font-classic)] text-4xl md:text-5xl font-light text-[var(--gold)]">
+                    $300
+                  </p>
+                  <p className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
+                    per hour
+                  </p>
                 </div>
+                <p className="mt-6 text-lg text-[var(--ink-light)] leading-relaxed">
+                  Assessment is billed hourly, and the total depends on complexity. A focused question about a single area takes fewer hours than a broad diagnostic assessment with several conditions in play. The hourly rate covers every part of the work, including the hours spent scoring, interpreting, and writing: the report is part of the assessment rather than an add-on sold separately.
+                </p>
+                <p className="mt-6 text-lg text-[var(--ink-light)] leading-relaxed">
+                  I will give you an estimated range of hours during the free consult, once I know what we are looking at, so you have a realistic total before anything begins. If the picture turns out to be more complicated than it looked, I tell you before the hours are spent rather than after.
+                </p>
 
                 <dl className="mt-12 space-y-8">
                   <div>
@@ -330,7 +313,7 @@ export default function AssessmentPage() {
                       Payment
                     </dt>
                     <dd className="mt-3 text-lg text-[var(--ink-light)] leading-relaxed">
-                      Half at the first session, half at the feedback session. Assessment is private pay. A superbill is available on request if you would like to submit for out-of-network reimbursement &mdash; see{" "}
+                      Billed as the work is done, rather than in one lump at the end. Assessment is private pay. A superbill is available on request if you would like to submit for out-of-network reimbursement &mdash; see{" "}
                       <Link
                         href="/fees"
                         className="text-[var(--ink)] border-b border-[var(--ink)] pb-0.5 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
