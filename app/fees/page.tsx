@@ -111,16 +111,6 @@ export default function FeesPage() {
                   </Link>{" "}
                   for what that covers.
                 </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  I currently have low-fee spots available in my assessment practice &mdash; you are welcome to{" "}
-                  <Link
-                    href="mailto:therapy@madronelove.com"
-                    className="text-[var(--ink)] border-b border-[var(--ink)] pb-0.5 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
-                  >
-                    email me
-                  </Link>{" "}
-                  for more information.
-                </p>
               </div>
             </div>
           </div>
