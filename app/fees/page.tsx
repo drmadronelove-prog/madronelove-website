@@ -33,6 +33,24 @@ const reimbursementOptions = [
   },
 ]
 
+const rates = [
+  {
+    name: "Individual therapy",
+    rate: "$250",
+    unit: "per session",
+  },
+  {
+    name: "Assessment",
+    rate: "$300",
+    unit: "per hour",
+  },
+  {
+    name: "Couples therapy",
+    rate: "$400",
+    unit: "per session",
+  },
+]
+
 export default function FeesPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[var(--background)]">
@@ -59,7 +77,39 @@ export default function FeesPage() {
               </div>
               <div className="lg:col-span-8 space-y-6">
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  I am an out-of-network provider, and my fees are commensurate with my training and experience. Fee specifics are discussed during the consultation.
+                  I am an out-of-network provider, and my fees are commensurate with my training and experience.
+                </p>
+
+                <dl className="divide-y divide-[var(--border)] border-t border-b border-[var(--border)]">
+                  {rates.map((item) => (
+                    <div
+                      key={item.name}
+                      className="py-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1"
+                    >
+                      <dt className="font-[var(--font-classic)] text-xl font-light text-[var(--ink)]">
+                        {item.name}
+                      </dt>
+                      <dd className="flex items-baseline gap-3">
+                        <span className="font-[var(--font-classic)] text-2xl font-light text-[var(--gold)]">
+                          {item.rate}
+                        </span>
+                        <span className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
+                          {item.unit}
+                        </span>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+
+                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
+                  Assessment is billed hourly, and the total depends on complexity. You get an estimated range of hours during the free consult, once I know what we are looking at &mdash; see{" "}
+                  <Link
+                    href="/assessment"
+                    className="text-[var(--ink)] border-b border-[var(--ink)] pb-0.5 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
+                  >
+                    assessment
+                  </Link>{" "}
+                  for what that covers.
                 </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                   I currently have low-fee spots available in my assessment practice &mdash; you are welcome to{" "}
