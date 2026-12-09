@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: "Will this go on my permanent record?",
-    a: "Your report is yours. I do not send it anywhere without your written consent. If you want it sent to a doctor or an employer, you tell me and I send it; otherwise nobody sees it but you.",
+    a: "I do not send it anywhere without your written consent. If you want it sent to a doctor or an employer, you tell me and I send it; otherwise nobody sees it but you.",
   },
   {
     q: "Do you assess children?",
@@ -321,14 +321,6 @@ export default function AssessmentPage() {
                         fees
                       </Link>{" "}
                       for the services that can handle much of that process for you.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                      Sliding scale
-                    </dt>
-                    <dd className="mt-3 text-lg text-[var(--ink-light)] leading-relaxed">
-                      A limited number of reduced-fee assessments are available each quarter. Ask during the consult. There is no application and no means-testing paperwork.
                     </dd>
                   </div>
                 </dl>
