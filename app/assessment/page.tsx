@@ -77,10 +77,6 @@ const faqs = [
     a: "For adult autism and ADHD assessment, yes. The evidence supports it, and for many autistic adults it is better: you are in your own space, you control the sensory environment, and you are not managing a waiting room before we start.",
   },
   {
-    q: "What if I do not meet criteria?",
-    a: "Then I tell you that, and I tell you what I think is going on instead. You still get the full report, which will be useful either way. Nobody has ever left that conversation with nothing.",
-  },
-  {
     q: "Can I get medication with this?",
     a: "I am a psychologist, so I do not prescribe. The report is written so a prescriber can use it, and I can point you toward psychiatrists and psychiatric nurse practitioners who work well with neurodivergent adults.",
   },
