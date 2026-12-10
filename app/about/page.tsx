@@ -20,9 +20,6 @@ export default function AboutPage() {
             <h1 className="font-[var(--font-classic)] text-4xl md:text-5xl lg:text-6xl font-light text-[var(--ink)] leading-[1.1] tracking-tight">
               About
             </h1>
-            <p className="mt-6 font-[var(--font-classic)] text-xl md:text-2xl font-light text-[var(--ink-light)]">
-              Madrone Love, PsyD (she/her), licensed clinical psychologist, Berkeley
-            </p>
           </div>
         </section>
 
