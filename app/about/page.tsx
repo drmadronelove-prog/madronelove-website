@@ -56,7 +56,7 @@ export default function AboutPage() {
                   In her clinical work, Dr. Love utilizes mindfulness-based approaches with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing.
                 </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Dr. Love is an adjunct professor at the California Institute of Integral Studies where she teaches cognitive behavioral therapy, ethics and multicultural counseling.
+                  Dr. Love is a former assistant professor and current adjunct professor at the California Institute of Integral Studies, where she teaches cognitive behavioral therapy, ethics and multicultural counseling.
                 </p>
               </div>
             </div>
@@ -118,7 +118,7 @@ export default function AboutPage() {
               </div>
               <div className="lg:col-span-8 space-y-6">
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Adjunct professor at the California Institute of Integral Studies, teaching cognitive behavioral therapy, ethics, and multicultural counseling.
+                  Former assistant professor and current adjunct professor at the California Institute of Integral Studies, teaching cognitive behavioral therapy, ethics, and multicultural counseling.
                 </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                   Research in qualitative methods and epistemic pluralism within the facilitation of MDMA-assisted psychotherapy.
