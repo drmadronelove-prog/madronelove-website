@@ -68,10 +68,10 @@ export default function AboutPage() {
                   Dr. Love is the founder of the Graduate Student Association for Psychedelic Studies (GSAPS), the co-founder of the Multiracial Mental Health therapist directory, and is the host of Multiracial Mental Health: The Podcast.
                 </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  In her clinical work, Dr. Love utilizes mindfulness-based approaches with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing. Her clinical interests revolve around relationships, neurodivergence, anxiety/OCD, spirituality, and multicultural care.
+                  In her clinical work, Dr. Love utilizes mindfulness-based approaches with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing.
                 </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Dr. Love&rsquo;s research is focused on qualitative research methods and epistemic pluralism within the facilitation of MDMA-assisted Psychotherapy. Dr. Love is an adjunct professor at the California Institute of Integral Studies where she teaches cognitive behavioral therapy, ethics and multicultural counseling.
+                  Dr. Love is an adjunct professor at the California Institute of Integral Studies where she teaches cognitive behavioral therapy, ethics and multicultural counseling.
                 </p>
               </div>
             </div>
