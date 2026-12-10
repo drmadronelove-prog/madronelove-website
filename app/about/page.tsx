@@ -18,21 +18,6 @@ const training = [
   "I-CBT Institute",
 ]
 
-const approaches = [
-  "Acceptance and Commitment Therapy (ACT)",
-  "Dialectical Behavioral Therapy (DBT)",
-  "Compassion Focused Therapy",
-  "Motivational Interviewing",
-]
-
-const interests = [
-  "Relationships",
-  "Neurodivergence",
-  "Anxiety and OCD",
-  "Spirituality",
-  "Multicultural care",
-]
-
 export default function AboutPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[var(--background)]">
@@ -110,39 +95,13 @@ export default function AboutPage() {
                   Approach
                 </h2>
               </div>
-              <div className="lg:col-span-8">
+              <div className="lg:col-span-8 space-y-6">
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Dr. Love&rsquo;s primary intervention is humanistic psychotherapy. The modalities below are what she draws on within that frame rather than alternatives to it.
+                  Dr. Love&rsquo;s primary intervention is humanistic psychotherapy. Within that frame she draws on mindfulness-based approaches, with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing.
                 </p>
-
-              <div className="mt-12 grid sm:grid-cols-2 gap-12">
-                <div>
-                  <p className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)] mb-6">
-                    Modalities
-                  </p>
-                  <ul className="space-y-4 text-[var(--ink)]">
-                    {approaches.map((item) => (
-                      <li key={item} className="flex items-start gap-4">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[var(--sage)] mt-2.5 shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <p className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)] mb-6">
-                    Clinical Interests
-                  </p>
-                  <ul className="space-y-4 text-[var(--ink)]">
-                    {interests.map((item) => (
-                      <li key={item} className="flex items-start gap-4">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[var(--sage)] mt-2.5 shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
+                  Her clinical interests are relationships, neurodivergence, anxiety and OCD, spirituality, and multicultural care.
+                </p>
               </div>
             </div>
           </div>
