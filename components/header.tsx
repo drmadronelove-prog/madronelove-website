@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useState, useEffect } from "react"
 
 const navigation = [
-  { name: "About", href: "/#about" },
+  { name: "About", href: "/about" },
   { name: "Specialties", href: "/specialties" },
   { name: "Assessment", href: "/assessment" },
   { name: "Fees", href: "/fees" },
