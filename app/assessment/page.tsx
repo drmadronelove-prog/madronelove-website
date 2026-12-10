@@ -166,14 +166,7 @@ export default function AssessmentPage() {
                 </h2>
               </div>
               <div className="lg:col-span-8">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Five meetings in all: two two-hour assessment sessions with you, two shorter conversations with people who know you, and a feedback session where I share the report. Four to six weeks from first contact to final report, depending mostly on how quickly the collateral conversations can be scheduled. I do not keep a wait list, so a first appointment is usually within two weeks.
-                </p>
-                <p className="mt-6 text-lg text-[var(--ink-light)] leading-relaxed">
-                  That is the shape of an autism or ADHD assessment. A general diagnostic assessment follows the same arc, but the measures and the number of interview hours are chosen once I know what we are looking at, and the collateral conversations are not always necessary. I tell you which applies to you on the consult.
-                </p>
-
-                <ol className="mt-12 space-y-10">
+                <ol className="space-y-10">
                   {steps.map((step) => (
                     <li key={step.number} className="grid sm:grid-cols-[3rem_1fr] gap-x-6 gap-y-2">
                       <span className="text-[13px] font-medium tracking-[0.15em] text-[var(--ink-muted)] pt-2">
