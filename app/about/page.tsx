@@ -53,46 +53,16 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Approach and interests */}
+        {/* Community */}
         <section className="py-16 border-t border-[var(--border)]">
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
               <div className="lg:col-span-4">
                 <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  Approach
+                  Community
                 </h2>
               </div>
               <div className="lg:col-span-8 space-y-6">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Dr. Love&rsquo;s primary intervention is humanistic psychotherapy. Within that frame she draws on mindfulness-based approaches, with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Her clinical interests are relationships, neurodivergence, anxiety and OCD, spirituality, and multicultural care.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Teaching and research */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  Teaching, Research &amp; Community
-                </h2>
-              </div>
-              <div className="lg:col-span-8 space-y-6">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Former assistant professor and current adjunct professor at the California Institute of Integral Studies, teaching cognitive behavioral therapy, ethics, and multicultural counseling.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Research in qualitative methods and epistemic pluralism within the facilitation of MDMA-assisted psychotherapy.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Founder of the Graduate Student Association for Psychedelic Studies (GSAPS), co-founder of the Multiracial Mental Health therapist directory, and host of Multiracial Mental Health: The Podcast.
-                </p>
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                   Dr. Love serves on the board of the Sati Center for Buddhist Studies, where she, along with Gil Fronsdal, established the Certificate programs in Buddhist Studies and Spiritual Care.
                 </p>
