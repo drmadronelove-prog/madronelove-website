@@ -123,38 +123,6 @@ export default function AssessmentPage() {
             <h1 className="font-[var(--font-classic)] text-4xl md:text-5xl lg:text-6xl font-light text-[var(--ink)] leading-[1.1] tracking-tight">
               Assessment
             </h1>
-            <p className="mt-6 font-[var(--font-classic)] text-xl md:text-2xl font-light text-[var(--ink-light)]">
-              Adult autism, ADHD, OCD, PTSD, and general diagnostic assessment. Assessing for difference, not deficit.
-            </p>
-            <ul className="mt-10 flex flex-wrap gap-x-10 gap-y-3 text-xs font-medium tracking-[0.15em] uppercase text-[var(--ink-muted)]">
-              <li>Telehealth across California</li>
-              <li>No wait list, usually within two weeks</li>
-              <li>Full written report included</li>
-            </ul>
-          </div>
-        </section>
-
-        {/* Overview */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  Why People Come
-                </h2>
-              </div>
-              <div className="lg:col-span-8 space-y-6">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Most people arrive at assessment after years of sensing that something about how they focus, connect, or move through the world has never quite matched the explanations on offer. Maybe you have been called careless, or too intense, or too sensitive. Maybe you have compensated so well for so long that the effort itself has become the problem.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  An assessment is a structured way to take that question seriously. The point is not to sort you into a category. It is to give you an accurate account of how your mind actually works, and language precise enough to do something with.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  Whether or not it ends in a diagnosis, the aim is the same: a clearer understanding of yourself, and recommendations you can put to use at work, in school, in your relationships, and in how you treat yourself.
-                </p>
-              </div>
-            </div>
           </div>
         </section>
 
