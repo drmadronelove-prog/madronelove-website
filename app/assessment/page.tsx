@@ -249,30 +249,6 @@ export default function AssessmentPage() {
           </div>
         </section>
 
-        {/* Who I am */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  The Assessing Clinician
-                </h2>
-              </div>
-              <div className="lg:col-span-8 space-y-6">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  I am Madrone Love, a licensed clinical psychologist (PSY35899) in Berkeley. I trained at UC Berkeley and the Wright Institute, did my internship at the University of Wisconsin-Madison and my postdoctoral fellowship at UCSF, and currently teach clinical psychology at the California Institute of Integral Studies.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  My specialized training is in OCD (exposure and response prevention, and inference-based CBT through the I-CBT Institute) and in trauma, alongside neurodivergence. That combination is the reason I assess the way I do: the conditions that get confused with each other are ones I actually treat.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  I am neurodivergent-affirming in practice and not only in the words on this page. That means I do not treat masking as deception, I do not treat your self-knowledge as a symptom, and I do not write reports that describe you as a collection of deficits.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* CTA */}
         <section className="py-24 bg-[var(--stone)]">
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
