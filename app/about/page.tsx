@@ -8,16 +8,6 @@ export const metadata = {
     "Dr. Madrone Love, PsyD, is a licensed clinical psychologist in Berkeley specializing in neurodivergence, anxiety and OCD, relationships, and multicultural care.",
 }
 
-const training = [
-  "University of Pennsylvania (BA)",
-  "UC Berkeley (MA, Afro-Diasporic Studies)",
-  "Wright Institute (PsyD, Clinical Psychology)",
-  "University of Wisconsin-Madison (Predoctoral Internship)",
-  "UCSF (Postdoctoral Fellowship)",
-  "International OCD Foundation (ERP)",
-  "I-CBT Institute",
-]
-
 export default function AboutPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[var(--background)]">
@@ -58,29 +48,6 @@ export default function AboutPage() {
                 <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                   Dr. Love is a former assistant professor and current adjunct professor at the California Institute of Integral Studies, where she teaches cognitive behavioral therapy, ethics and multicultural counseling.
                 </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Training */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  Training
-                </h2>
-              </div>
-              <div className="lg:col-span-8">
-                <ul className="space-y-4 text-[var(--ink)]">
-                  {training.map((item) => (
-                    <li key={item} className="flex items-start gap-4">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[var(--sage)] mt-2.5 shrink-0" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
               </div>
             </div>
           </div>
