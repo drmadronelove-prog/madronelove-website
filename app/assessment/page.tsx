@@ -59,15 +59,6 @@ const steps = [
   },
 ]
 
-const reportContents = [
-  "A plain-language summary on the first page that you could hand to a family member.",
-  "Your history and what you reported, written so you recognize yourself in it.",
-  "Every diagnostic criterion addressed individually, with the specific evidence for or against it. Not a checklist and not a paragraph of conclusions you have to take on faith.",
-  "Test results with what each measure does and does not tell us.",
-  "Differential diagnosis: what else was considered and why it was ruled in or out.",
-  "Specific recommendations, including accommodations for work or school written in language an HR department will accept.",
-]
-
 const faqs = [
   {
     q: "How long does the whole thing take?",
@@ -183,37 +174,6 @@ export default function AssessmentPage() {
                     </li>
                   ))}
                 </ol>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* The report */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  What the Report Actually Contains
-                </h2>
-              </div>
-              <div className="lg:col-span-8">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  The report is the thing you are paying for, so here is what is in it.
-                </p>
-                <ul className="mt-8 space-y-5">
-                  {reportContents.map((item) => (
-                    <li
-                      key={item}
-                      className="pl-6 border-l border-[var(--border)] text-lg text-[var(--ink-light)] leading-relaxed"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-10 text-lg text-[var(--ink-light)] leading-relaxed">
-                  If you want one, I will also write a separate strengths-based accommodation letter for your employer. It describes the conditions under which you do your best work and includes no diagnostic language at all, so you can hand it over without disclosing anything you would rather keep private. There is no extra fee for it.
-                </p>
               </div>
             </div>
           </div>
