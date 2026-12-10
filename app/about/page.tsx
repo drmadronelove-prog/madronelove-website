@@ -110,7 +110,12 @@ export default function AboutPage() {
                   Approach
                 </h2>
               </div>
-              <div className="lg:col-span-8 grid sm:grid-cols-2 gap-12">
+              <div className="lg:col-span-8">
+                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
+                  Dr. Love&rsquo;s primary intervention is humanistic psychotherapy. The modalities below are what she draws on within that frame rather than alternatives to it.
+                </p>
+
+              <div className="mt-12 grid sm:grid-cols-2 gap-12">
                 <div>
                   <p className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)] mb-6">
                     Modalities
@@ -137,6 +142,7 @@ export default function AboutPage() {
                     ))}
                   </ul>
                 </div>
+              </div>
               </div>
             </div>
           </div>
