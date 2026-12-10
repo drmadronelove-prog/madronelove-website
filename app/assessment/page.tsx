@@ -156,30 +156,6 @@ export default function AssessmentPage() {
           </div>
         </section>
 
-        {/* Differential */}
-        <section className="py-16 border-t border-[var(--border)]">
-          <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
-              <div className="lg:col-span-4">
-                <h2 className="text-xs font-medium tracking-[0.2em] uppercase text-[var(--ink-muted)]">
-                  Getting the Right Answer, Not Just an Answer
-                </h2>
-              </div>
-              <div className="lg:col-span-8 space-y-6">
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  A lot of things look like ADHD. Trauma looks like ADHD. Anxiety looks like ADHD. OCD looks like autism. Autistic burnout looks like depression. An assessment that only goes looking for the thing you asked about will usually find it.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  My training is in OCD and trauma as well as neurodivergence, so I work the differential deliberately. I will tell you when something else explains the picture better, and I will tell you when more than one thing is true at once, which is the most common outcome in adults.
-                </p>
-                <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                  That also means I will tell you if I do not think you meet criteria. That answer is harder to hear and it is the reason the process is worth paying for.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* How it works */}
         <section className="py-16 border-t border-[var(--border)]">
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
