@@ -24,7 +24,7 @@ export default function AboutPage() {
                 Dr. Madrone Love (she/her) obtained her BA from the University of Pennsylvania and MA from UC Berkeley in Afro-Diasporic Studies before earning a Psy.D. in Clinical Psychology from the Wright Institute in Berkeley, CA. Dr. Love completed her predoctoral internship at the University of Wisconsin-Madison&apos;s University Health Services and her postdoctoral fellowship at UC San Francisco (UCSF).
               </p>
               <p className="text-lg text-[var(--ink-light)] leading-relaxed">
-                Dr. Love is the founder of the Graduate Student Association for Psychedelic Studies (GSAPS), the co-founder of the Multiracial Mental Health therapist directory, and is the host of Multiracial Mental Health: The Podcast. She serves on the board of the Sati Center for Buddhist Studies, where she, along with Gil Fronsdal, established the Certificate programs in Buddhist Studies and Spiritual Care.
+                Dr. Love is the founder of the Graduate Student Association for Psychedelic Studies (GSAPS), the co-founder of the Multiracial Mental Health therapist directory, and is the host of Multiracial Mental Health: The Podcast. She serves on the board of the Sati Center for Buddhist Studies, where she, along with Gil Fronsdal, established the Certificate programs in Theravada Studies and Spiritual Care.
               </p>
               <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                 In her clinical work, Dr. Love utilizes mindfulness-based approaches with a focus on Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Compassion Focused Therapy, and Motivational Interviewing.
