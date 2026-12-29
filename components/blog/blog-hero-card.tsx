@@ -9,12 +9,12 @@ const PAPER_BG =
 // Each card gets a clear colour identity from the settled palette: a
 // saturated accent (border + stripe + labels) over a soft matching tint.
 const VARIANTS = [
-  { accent: "#5F7880", surface: "#E9EDEE" }, // slate
-  { accent: "#A3573B", surface: "#F6EBE5" }, // plum
-  { accent: "#D9B87C", surface: "#f5efe0" }, // gold
-  { accent: "#9FAFB7", surface: "#EAEEEF" }, // glass
-  { accent: "#C17254", surface: "#f6ece7" }, // rose
-  { accent: "#8A9A9E", surface: "#EEF0F0" }, // mist
+  { accent: "#5F7880", text: "#4C636A", surface: "#E9EDEE" }, // slate
+  { accent: "#A3573B", text: "#8E472E", surface: "#F6EBE5" }, // plum
+  { accent: "#D9B87C", text: "#8A6526", surface: "#f5efe0" }, // gold
+  { accent: "#9FAFB7", text: "#56686F", surface: "#EAEEEF" }, // glass
+  { accent: "#C17254", text: "#A3573B", surface: "#f6ece7" }, // rose
+  { accent: "#8A9A9E", text: "#566568", surface: "#EEF0F0" }, // mist
 ]
 
 export type BlogHeroCardData = {
@@ -72,7 +72,7 @@ export function BlogHeroCard({
                 fontWeight: 600,
                 letterSpacing: "0.16em",
                 textTransform: "uppercase",
-                color: variant.accent,
+                color: variant.text,
               }}
             >
               {post.category ?? "Essay"}
@@ -82,7 +82,7 @@ export function BlogHeroCard({
                 className="text-[0.66rem] shrink-0"
                 style={{
                   fontFamily: "var(--font-body)",
-                  color: "rgba(61,68,69,0.4)",
+                  color: "rgba(61,68,69,0.7)",
                   letterSpacing: "0.1em",
                 }}
               >
@@ -109,29 +109,13 @@ export function BlogHeroCard({
               className="flex items-center gap-2 text-[0.7rem]"
               style={{
                 fontFamily: "var(--font-body)",
-                color: variant.accent,
+                color: variant.text,
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
                 fontWeight: 600,
               }}
             >
               Read essay
-              <svg
-                width="16"
-                height="11"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                style={{
-                  transform: isHovered ? "translateX(3px)" : "translateX(0)",
-                  transition: "transform 0.2s ease",
-                }}
-              >
-                <path d="M5 12h14M13 5l7 7-7 7" />
-              </svg>
             </span>
           </div>
         </div>

@@ -7,9 +7,9 @@ const PAPER_BG =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.68' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E\")"
 
 const VARIANTS = [
-  { accent: "#5F7880", surface: "#FFFFFF" }, // slate on paper
+  { accent: "#4C636A", surface: "#FFFFFF" }, // slate on paper
   { accent: "#A3573B", surface: "#E1E6E8" }, // plum on linen
-  { accent: "#8A9A9E", surface: "#FFFFFF" }, // mist on paper
+  { accent: "#566568", surface: "#FFFFFF" }, // mist on paper
 ]
 
 type CommonCard = {
@@ -136,7 +136,7 @@ function FeatureCardView({
               letterSpacing: "0.14em",
               textTransform: "uppercase",
               color: variant.accent,
-              opacity: 0.85,
+              
             }}
           >
             {card.category}
@@ -145,7 +145,7 @@ function FeatureCardView({
             className="text-[0.65rem] shrink-0"
             style={{
               fontFamily: "var(--font-body)",
-              color: "rgba(61,68,69,0.5)",
+              color: "rgba(61,68,69,0.7)",
               letterSpacing: "0.1em",
             }}
           >
@@ -177,18 +177,6 @@ function FeatureCardView({
           }}
         >
           <span>{card.footerLabel}</span>
-          <svg
-            width="14"
-            height="10"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
         </div>
       </div>
     </div>

@@ -64,10 +64,10 @@ export function CouplesClassificationTool() {
   return (
     <div id="couples-tool-top">
 <div style={css("position: relative; overflow: hidden; font-family: var(--font-body); color: #3D4445; background-color: var(--paper); background-image: var(--bg-lines); padding: 144px 24px 80px; box-sizing: border-box; min-height: 100%")}>
-<div aria-hidden="true" style={css("position: absolute; top: -110px; right: -80px; width: 280px; height: 280px; border-radius: 9999px; background: #D9B87C")}></div>
-<div aria-hidden="true" style={css("position: absolute; top: 120px; right: 150px; width: 72px; height: 72px; border-radius: 9999px; background: #C17254")}></div>
-<div aria-hidden="true" style={css("position: absolute; top: 40px; right: 250px; width: 32px; height: 32px; border-radius: 9999px; background: #9FAFB7")}></div>
-<div aria-hidden="true" style={css("position: absolute; top: 260px; left: -70px; width: 160px; height: 160px; border-radius: 9999px; background: #9FAFB7")}></div>
+<div aria-hidden="true" style={css("position: absolute; top: 40px; right: -120px; width: 280px; height: 280px; border-radius: 9999px; background: #D9B87C")}></div>
+<div aria-hidden="true" style={css("position: absolute; top: 290px; right: 120px; width: 72px; height: 72px; border-radius: 9999px; background: #C17254")}></div>
+<div aria-hidden="true" style={css("position: absolute; top: 200px; right: 210px; width: 32px; height: 32px; border-radius: 9999px; background: #9FAFB7")}></div>
+<div aria-hidden="true" style={css("position: absolute; top: 320px; left: -90px; width: 160px; height: 160px; border-radius: 9999px; background: #9FAFB7")}></div>
 <div style={css("position: relative; max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px")}>
 <header style={css("display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; max-width: 780px; margin: 0 auto")}>
 <p style={css("margin: 0; display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: 22px; letter-spacing: -.01em")}><span aria-hidden="true" style={css("display: inline-block; width: 28px; height: 1.5px; background: #D9B87C")}></span>Madrone Love, PsyD<span aria-hidden="true" style={css("display: inline-block; width: 28px; height: 1.5px; background: #D9B87C")}></span></p>
