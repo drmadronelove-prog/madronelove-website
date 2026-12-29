@@ -23,7 +23,7 @@ const italiana = Italiana({
 
 export const metadata: Metadata = {
   title: 'Dr. Madrone Love, PsyD | Clinical Psychology | Berkeley, Oakland',
-  description: 'Clinical psychology for high-achieving professionals navigating complexity. Evidence-based treatment integrating Buddhist psychology. OCD, anxiety, trauma, neurodivergent adults.',
+  description: 'Clinical psychology for high-achieving professionals navigating complexity. Evidence-based treatment integrating Buddhist psychology. OCD, anxiety, tech burnout, neurodivergent adults.',
   keywords: ['clinical psychologist', 'Berkeley therapist', 'OCD treatment', 'anxiety therapy', 'neurodivergent adults', 'Buddhist psychology'],
   icons: {
     icon: '/icon-light-32x32.png',
