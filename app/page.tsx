@@ -2,10 +2,12 @@ import Link from "next/link"
 import Image from "next/image"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { PracticeStructuredData } from "@/components/practice-structured-data"
 
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[var(--background)]">
+      <PracticeStructuredData />
       <Header />
       
       <main className="flex-1">
@@ -16,8 +18,20 @@ export default function HomePage() {
               {/* Text - Left side */}
               <div className="lg:col-span-5 lg:pr-8">
                 <h1 className="font-[var(--font-classic)] text-[2.75rem] md:text-[3.5rem] lg:text-[4rem] font-light text-[var(--ink)] leading-[1.1] tracking-tight">
-                  Support with the <em className="text-[var(--gold)]">process</em> of change.
+                  Psychotherapy for <em className="text-[var(--gold)]">neurodivergent</em> adults
                 </h1>
+                <p className="mt-6 font-serif text-2xl text-[var(--ink)] leading-snug">
+                  Support with the process of change.
+                </p>
+                <p className="mt-4 text-lg text-[var(--ink-light)] leading-relaxed">
+                  In Berkeley, minutes from Oakland, and by telehealth throughout California.
+                </p>
+                <Link
+                  href="/neurodivergent-therapy-berkeley"
+                  className="mt-6 inline-block text-[13px] font-medium tracking-[0.15em] uppercase text-[var(--ink)] border-b border-[var(--ink)] pb-1 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
+                >
+                  About neurodivergent therapy
+                </Link>
               </div>
 
               {/* Image - Right side, larger */}

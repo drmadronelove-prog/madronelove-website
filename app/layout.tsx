@@ -22,9 +22,9 @@ const italiana = Italiana({
 });
 
 export const metadata: Metadata = {
-  title: 'Dr. Madrone Love, PsyD | Clinical Psychology | Berkeley, Oakland',
-  description: 'Clinical psychology for high-achieving professionals navigating complexity. Evidence-based treatment integrating Buddhist psychology. OCD, anxiety, tech burnout, neurodivergent adults.',
-  keywords: ['clinical psychologist', 'Berkeley therapist', 'OCD treatment', 'anxiety therapy', 'neurodivergent adults', 'Buddhist psychology'],
+  title: 'Neurodivergent Therapist in Berkeley, CA | Dr. Madrone Love, PsyD',
+  description: 'Psychotherapy for neurodivergent adults in Berkeley and Oakland, and by telehealth throughout California. Autism, ADHD, AuDHD, OCD, anxiety, tech burnout, and relationships.',
+  keywords: ['neurodivergent therapist Berkeley', 'neurodivergent therapist Oakland', 'autism therapy for adults', 'ADHD therapy for adults', 'AuDHD', 'OCD treatment', 'clinical psychologist'],
   icons: {
     icon: '/icon-light-32x32.png',
     apple: '/apple-icon.png',

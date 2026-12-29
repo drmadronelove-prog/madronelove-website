@@ -16,6 +16,12 @@ export function Footer() {
               <p className="text-sm text-[var(--ink-muted)]">
                 PSY35899
               </p>
+              <Link
+                href="/neurodivergent-therapy-berkeley"
+                className="block pt-2 text-sm text-[var(--ink-muted)] hover:text-[var(--ink)] transition-colors duration-300"
+              >
+                Neurodivergent therapy in Berkeley
+              </Link>
             </div>
             
             <div className="flex flex-col md:items-end gap-1 text-sm text-[var(--ink-muted)]">
