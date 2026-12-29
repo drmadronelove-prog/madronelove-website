@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer"
 
 export const metadata = {
   title: "Areas of Focus | Dr. Madrone Love, PsyD",
-  description: "Specialized treatment for OCD, anxiety, complex trauma, neurodivergent adults, and relationships. Evidence-based therapy with ketamine-assisted options available.",
+  description: "Specialized treatment for OCD, anxiety, AI anxiety, tech burnout, neurodivergent adults, and relationships. Evidence-based therapy with ketamine-assisted options available.",
 }
 
 const specialties = [
@@ -16,22 +16,22 @@ const specialties = [
     description: "The problem isn't the intrusive thought. It's everything you've arranged around it: the checking, the reassurance, the quiet avoidance that made your world smaller so gradually you didn't notice. I use ERP and inference-based CBT to help you build a different relationship to uncertainty, one where you can let a thought be there without needing to solve it.",
   },
   {
-    id: "complex-trauma",
-    number: "02",
-    title: "Complex Trauma",
-    description: "What people call \"overreacting\" is usually a precise response to conditions that no longer exist. You learned what was dangerous, what had to be hidden, what would get you left. Those lessons became automatic. The work is understanding what you built to survive, then discovering what else becomes possible.",
-  },
-  {
     id: "neurodivergence",
-    number: "03",
+    number: "02",
     title: "Neurodivergence",
     description: "Most advice about attention, organization, and emotional regulation assumes a particular kind of nervous system. If yours is different, the advice isn't slightly off. It's for someone else. I work with ADHD, autism, giftedness, and their overlaps, oriented toward how you actually work rather than how far you are from a standard that was never yours. In addition to supporting neurodivergent individuals, I also work with their partners and family members to help them navigate their neurodiverse relationships.",
   },
   {
     id: "relationships",
-    number: "04",
+    number: "03",
     title: "Relationships",
     description: "What repeats in your relationships isn't random. It usually traces back to what you learned early about what connection requires and what has to be sacrificed to keep it. Those strategies run quietly. They show up in how you fight, how you pull back, what you can't bring yourself to ask for. Seeing them clearly is what opens up room.",
+  },
+  {
+    id: "ai-anxiety-tech-burnout",
+    number: "04",
+    title: "AI Anxiety & Tech Burnout",
+    description: "You might be building the tools that worry you, or watching them learn your job. The fear makes sense, and so does the grief, whether it's for a craft you spent years on or a future you were counting on. Meanwhile there are layoffs, reorgs, and a pace that was hard to sustain before any of this. I work with anxiety, depression, grief, and burnout in people who work in tech, and in people whose work is being changed by it. We sort out what's in your control at work, what isn't, and what you're willing to let the job cost you.",
   },
 ]
 
