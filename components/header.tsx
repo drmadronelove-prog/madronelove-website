@@ -137,14 +137,6 @@ export function Header() {
             </Link>
           ))}
           <ResourcesMenu />
-          <Link
-            href="https://www.oliveclinical.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[13px] font-medium tracking-wide uppercase text-[var(--ink)] hover:text-[var(--ink-muted)] transition-colors duration-300"
-          >
-            Olive Clinical
-          </Link>
         </div>
 
         {/* Mobile menu button */}
@@ -182,15 +174,6 @@ export function Header() {
           <div className="-mx-5 border-t border-[var(--border)] pt-6">
             <ResourceLinks onNavigate={() => setMobileMenuOpen(false)} />
           </div>
-          <Link
-            href="https://www.oliveclinical.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block text-sm font-medium tracking-wide uppercase text-[var(--ink)]"
-            onClick={() => setMobileMenuOpen(false)}
-          >
-            Olive Clinical
-          </Link>
         </div>
       </div>
     </header>
