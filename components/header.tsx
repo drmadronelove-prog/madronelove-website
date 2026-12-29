@@ -1,7 +1,8 @@
 "use client"
 
 import Link from "next/link"
-import { useState, useEffect } from "react"
+import { useState, useEffect, useRef } from "react"
+import { RESOURCE_GROUPS } from "@/lib/resources"
 
 const navigation = [
   { name: "About", href: "/about" },
@@ -9,8 +10,78 @@ const navigation = [
   { name: "Assessment", href: "/assessment" },
   { name: "Fees", href: "/fees" },
   { name: "Get in Touch", href: "/contact" },
-  { name: "Blog", href: "https://www.oliveclinical.com/blog", external: true },
 ]
+
+function ResourcesMenu() {
+  const [open, setOpen] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const onPointer = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false)
+    }
+    document.addEventListener("mousedown", onPointer)
+    document.addEventListener("keydown", onKey)
+    return () => {
+      document.removeEventListener("mousedown", onPointer)
+      document.removeEventListener("keydown", onKey)
+    }
+  }, [])
+
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen((o) => !o)}
+        aria-expanded={open}
+        className="inline-flex items-center gap-1.5 text-[13px] font-medium tracking-wide uppercase text-[var(--ink)] hover:text-[var(--ink-muted)] transition-colors duration-300"
+      >
+        Resources
+        <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} aria-hidden="true" className={`transition-transform duration-200 ${open ? "rotate-180" : ""}`}>
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </button>
+      {open && (
+        <div className="absolute right-0 top-full mt-4 w-72 bg-[var(--background)] border border-[var(--border)] shadow-lg py-4">
+          <ResourceLinks onNavigate={() => setOpen(false)} />
+        </div>
+      )}
+    </div>
+  )
+}
+
+function ResourceLinks({ onNavigate }: { onNavigate: () => void }) {
+  return (
+    <>
+      {RESOURCE_GROUPS.map((group) => (
+        <div key={group.heading} className="pb-3 last:pb-0">
+          <p className="px-5 pb-1 text-[11px] font-medium tracking-[0.15em] uppercase text-[var(--ink-muted)]">{group.heading}</p>
+          {group.items.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              {...(item.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              onClick={onNavigate}
+              className="block px-5 py-1.5 text-[15px] text-[var(--ink)] hover:bg-[var(--sage-muted)] transition-colors duration-200"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </div>
+      ))}
+      <Link
+        href="/resources"
+        onClick={onNavigate}
+        className="block mx-5 mt-3 pt-3 border-t border-[var(--border)] text-[13px] text-[var(--ink-muted)] hover:text-[var(--ink)] transition-colors duration-200"
+      >
+        View all resources
+      </Link>
+    </>
+  )
+}
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -60,12 +131,12 @@ export function Header() {
             <Link
               key={item.name}
               href={item.href}
-              {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="text-[13px] font-medium tracking-wide uppercase text-[var(--ink)] hover:text-[var(--ink-muted)] transition-colors duration-300"
             >
               {item.name}
             </Link>
           ))}
+          <ResourcesMenu />
           <Link
             href="https://www.oliveclinical.com/"
             target="_blank"
@@ -93,8 +164,8 @@ export function Header() {
 
       {/* Mobile menu */}
       <div
-        className={`lg:hidden overflow-hidden transition-all duration-500 ${
-          mobileMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        className={`lg:hidden transition-all duration-500 ${
+          mobileMenuOpen ? "max-h-[80vh] overflow-y-auto opacity-100" : "max-h-0 overflow-hidden opacity-0"
         }`}
       >
         <div className="bg-[var(--background)] border-t border-[var(--border)] px-6 py-8 space-y-6">
@@ -102,13 +173,15 @@ export function Header() {
             <Link
               key={item.name}
               href={item.href}
-              {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="block text-sm font-medium tracking-wide uppercase text-[var(--ink)]"
               onClick={() => setMobileMenuOpen(false)}
             >
               {item.name}
             </Link>
           ))}
+          <div className="-mx-5 border-t border-[var(--border)] pt-6">
+            <ResourceLinks onNavigate={() => setMobileMenuOpen(false)} />
+          </div>
           <Link
             href="https://www.oliveclinical.com/"
             target="_blank"

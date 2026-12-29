@@ -18,6 +18,23 @@
   --ink-light: #555D5F;
   --ink-muted: #7A8385;
 
+  /* Resource pages (skills, tools, assessments, blog) */
+  --paper: #F5F6F4;
+  --linen: #E8E6E1;
+  --soft: #C4D0D4;
+  --glass: #9FAFB7;
+  --mist: #8A9A9E;
+  --plum: #A3573B;
+  --rose: #C17254;
+  --dusk: #D3A08A;
+  --nav-teal: #5F7880;
+  --nav-coral: #A3573B;
+  --nav-salmon: #C17254;
+  --nav-amber: #96702F;
+  --nav-seafoam: #7F9299;
+  --nav-gold: #96702F;
+  --bg-lines: none;
+
   --background: #F5F6F4;
   --foreground: #3D4445;
   --card: #FFFFFF;
@@ -104,6 +121,25 @@
 }
 
 @theme inline {
+  --font-display: var(--font-display), Georgia, serif;
+  --font-body: var(--font-body), Georgia, serif;
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-linen: var(--linen);
+  --color-soft: var(--soft);
+  --color-glass: var(--glass);
+  --color-mist: var(--mist);
+  --color-slate: var(--slate);
+  --color-plum: var(--plum);
+  --color-rose: var(--rose);
+  --color-dusk: var(--dusk);
+  --color-gold: var(--gold);
+  --color-nav-teal: var(--nav-teal);
+  --color-nav-coral: var(--nav-coral);
+  --color-nav-salmon: var(--nav-salmon);
+  --color-nav-amber: var(--nav-amber);
+  --color-nav-seafoam: var(--nav-seafoam);
+  --color-nav-gold: var(--nav-gold);
   --font-sans: var(--font-sans), 'DM Sans', system-ui, sans-serif;
   --font-serif: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
@@ -252,4 +288,83 @@
   inset: -1px;
   border: 1px solid var(--border);
   pointer-events: none;
+}
+
+/* next/font sets its variables on <body>, so the aliases live there too. */
+body {
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+}
+
+/* Drop cap for blog article opening paragraphs — ink on paper. */
+.prose-drop-cap::first-letter,
+.prose-drop-cap-bg::first-letter {
+  float: left;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 600;
+  line-height: 0.85;
+  color: var(--ink);
+  padding-right: 0.12em;
+  padding-top: 0.05em;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .assessment-content {
+    display: block !important;
+  }
+  body > * [class*="md:mr-"] {
+    margin-right: 0 !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  li, label {
+    break-inside: avoid;
+  }
+  section {
+    break-inside: avoid;
+  }
+
+  /* When a FeatureCardGrid modal is open it's rendered as a body-level
+     portal. Hide every other body child and flatten the modal so the
+     assessment / worksheet content prints as a normal document. */
+  html.fcg-modal-open body > *:not(.fcg-modal-backdrop) {
+    display: none !important;
+  }
+  html.fcg-modal-open .fcg-modal-backdrop {
+    position: static !important;
+    inset: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    z-index: auto !important;
+    display: block !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  html.fcg-modal-open .fcg-modal-content {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: white !important;
+    color: black !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  html.fcg-modal-open .fcg-modal-content > button[aria-label="Close"] {
+    display: none !important;
+  }
 }
