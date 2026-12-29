@@ -31,7 +31,7 @@ const specialties = [
     id: "ai-anxiety-tech-burnout",
     number: "04",
     title: "AI Anxiety & Tech Burnout",
-    description: "You might be building the tools that worry you, or watching them learn your job. The fear makes sense, and so does the grief, whether it's for a craft you spent years on or a future you were counting on. Meanwhile there are layoffs, reorgs, and a pace that was hard to sustain before any of this. I work with anxiety, depression, grief, and burnout in people who work in tech, and in people whose work is being changed by it. We sort out what's in your control at work, what isn't, and what you're willing to let the job cost you.",
+    description: "You might be building the tools that worry you, or watching them learn your job. The fear makes sense, and so does the grief, whether it's for a craft you spent years on or a future you were counting on. Meanwhile there are layoffs, reorgs, and a pace that was hard to sustain before any of this. I work with anxiety, depression, grief, and burnout in people who work in tech, and in people whose work is being changed by it. We sort out what's in your control, what isn't, and what you're willing to let the anxiety cost you.",
   },
 ]
 
