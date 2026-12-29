@@ -141,7 +141,7 @@ export default function HomePage() {
                     AI Anxiety & Tech Burnout
                   </h3>
                   <p className="mt-4 text-[var(--ink-muted)] leading-relaxed">
-                    Sorting out what&apos;s in your control at work, what isn&apos;t, and what you&apos;re willing to let the job cost you.
+                    Sorting out what&apos;s in your control, what isn&apos;t, and what you&apos;re willing to let the anxiety cost you.
                   </p>
                 </Link>
               </div>

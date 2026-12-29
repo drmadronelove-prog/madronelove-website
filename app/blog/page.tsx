@@ -5,6 +5,7 @@ import { posts } from "./posts"
 export const metadata = {
   title: "Blog | Dr. Madrone Love, PsyD",
   description: "Thoughts on neurodivergent-affirming therapy, mental wellness, and living differently.",
+  alternates: { canonical: "https://madronelove.com/blog" },
 }
 
 export default function BlogPage() {

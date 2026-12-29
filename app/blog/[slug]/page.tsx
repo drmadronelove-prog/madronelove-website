@@ -18,6 +18,7 @@ export async function generateMetadata({
   return {
     title: `${post.title} | Dr. Madrone Love, PsyD`,
     description: post.subtitle,
+    alternates: { canonical: `https://madronelove.com/blog/${post.slug}` },
   }
 }
 
