@@ -414,7 +414,7 @@ export function TestsCards() {
         />
         <Section
           title="Questionnaires & Screeners"
-          subtitle="Self-report measures for ADHD, autism, alexithymia, mental imagery, sensory processing, dissociation, and more."
+          subtitle="Self-report measures for ADHD, autism, mental imagery, sensory processing, dissociation, and more."
           cards={SCREENERS}
           color="#5F7880"
         />
