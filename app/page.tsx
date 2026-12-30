@@ -26,12 +26,6 @@ export default function HomePage() {
                 <p className="mt-6 max-w-md text-balance text-lg text-[var(--ink-light)] leading-relaxed">
                   In Berkeley, minutes from Oakland, and by telehealth throughout California.
                 </p>
-                <Link
-                  href="/neurodivergent-therapy-berkeley"
-                  className="mt-6 inline-block text-[13px] font-medium tracking-[0.15em] uppercase text-[var(--ink)] border-b border-[var(--ink)] pb-1 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
-                >
-                  About neurodivergent therapy
-                </Link>
               </div>
 
               {/* Image - Right side, larger */}
