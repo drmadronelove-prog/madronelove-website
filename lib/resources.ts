@@ -8,6 +8,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
       { label: "ADHD Skills", href: "/adhd-skills", description: "Planners, worksheets, and essays on focus, time, and motivation." },
       { label: "ASD Skills", href: "/asd-skills", description: "A dysregulation log, a meltdown workbook, and more for autistic adults." },
       { label: "OCD Skills", href: "/ocd-skills", description: "Inference-based CBT worksheets, games, and a picture book." },
+      { label: "AI Anxiety", href: "/ai-anxiety", description: "Two videos and an art piece for people living and working with AI." },
       { label: "Neurodiverse Relationships", href: "/neurodiverse-relationships", description: "An interactive couples tool and writing on loving across neurotypes." },
     ],
   },

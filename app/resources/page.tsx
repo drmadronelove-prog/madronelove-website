@@ -4,7 +4,7 @@ import { RESOURCE_GROUPS } from "@/lib/resources"
 
 export const metadata = {
   title: "Resources | Dr. Madrone Love, PsyD",
-  description: "Free skills, worksheets, self-report screeners, games, and essays on ADHD, autism, OCD, and relationships from Dr. Madrone Love, PsyD.",
+  description: "Free skills, worksheets, self-report screeners, games, and essays on ADHD, autism, OCD, AI anxiety, and relationships from Dr. Madrone Love, PsyD.",
 }
 
 export default function ResourcesPage() {

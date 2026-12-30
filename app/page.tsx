@@ -17,16 +17,13 @@ export default function HomePage() {
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
               {/* Text - Left side */}
               <div className="lg:col-span-7">
-                <h1 className="font-[var(--font-classic)] text-[clamp(1.75rem,8.4vw,3.25rem)] xl:text-[3.625rem] font-light text-[var(--ink)] leading-[1.1] tracking-tight">
-                  <span className="block">Psychotherapy for</span>{" "}
-                  <span className="block">
-                    <em className="text-[var(--gold)]">neurodivergent</em> adults
-                  </span>
+                <h1 className="font-serif text-xl md:text-2xl text-[var(--ink-light)] leading-snug">
+                  Psychotherapy for neurodivergent adults
                 </h1>
-                <p className="mt-6 font-serif text-2xl text-[var(--ink)] leading-snug">
-                  Support with the process of change.
+                <p className="mt-4 font-[var(--font-classic)] text-[2.75rem] md:text-[3.5rem] lg:text-[4rem] font-light text-[var(--ink)] leading-[1.1] tracking-tight text-balance">
+                  Support with the <em className="text-[var(--gold)]">process</em> of change.
                 </p>
-                <p className="mt-4 max-w-md text-balance text-lg text-[var(--ink-light)] leading-relaxed">
+                <p className="mt-6 max-w-md text-balance text-lg text-[var(--ink-light)] leading-relaxed">
                   In Berkeley, minutes from Oakland, and by telehealth throughout California.
                 </p>
                 <Link

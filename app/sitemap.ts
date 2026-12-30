@@ -17,6 +17,7 @@ const PAGES = [
   "/adhd-skills",
   "/asd-skills",
   "/ocd-skills",
+  "/ai-anxiety",
   "/neurodiverse-relationships",
   "/neurodiverse-relationships/couples-tool",
   "/tests",
