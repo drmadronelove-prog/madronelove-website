@@ -8,7 +8,13 @@ export const metadata = {
   description: "Specialized treatment for OCD, anxiety, AI anxiety, tech burnout, neurodivergent adults, and relationships. Evidence-based therapy with ketamine-assisted options available.",
 }
 
-const specialties = [
+const specialties: {
+  id: string
+  number: string
+  title: string
+  description: string
+  link?: { href: string; label: string }
+}[] = [
   {
     id: "ocd-anxiety",
     number: "01",
@@ -20,6 +26,7 @@ const specialties = [
     number: "02",
     title: "Neurodivergence",
     description: "Most advice about attention, organization, and emotional regulation assumes a particular kind of nervous system. If yours is different, the advice isn't slightly off. It's for someone else. I work with ADHD, autism, giftedness, and their overlaps, oriented toward how you actually work rather than how far you are from a standard that was never yours. In addition to supporting neurodivergent individuals, I also work with their partners and family members to help them navigate their neurodiverse relationships.",
+    link: { href: "/neurodivergent-therapy-berkeley", label: "More about neurodivergent therapy in Berkeley" },
   },
   {
     id: "relationships",
@@ -93,6 +100,16 @@ export default function SpecialtiesPage() {
                       <p className="text-lg text-[var(--ink-light)] leading-relaxed">
                         {specialty.description}
                       </p>
+                      {specialty.link && (
+                        <p className="mt-6 text-lg">
+                          <Link
+                            href={specialty.link.href}
+                            className="text-[var(--ink)] border-b border-[var(--ink)] pb-0.5 hover:text-[var(--clay)] hover:border-[var(--clay)] transition-colors duration-300"
+                          >
+                            {specialty.link.label}
+                          </Link>
+                        </p>
+                      )}
                     </div>
                   </div>
                 </div>
