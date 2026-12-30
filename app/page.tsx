@@ -13,12 +13,15 @@ export default function HomePage() {
       <main className="flex-1">
         {/* Hero Section - Editorial asymmetric layout */}
         <section className="flex items-center">
-          <div className="mx-auto w-full max-w-6xl px-6 lg:px-8 pt-32 pb-[0.8rem]">
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-4 items-center">
+          <div className="mx-auto w-full max-w-6xl px-6 lg:px-8 pt-32 pb-12 lg:pt-40 lg:pb-20">
+            <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
               {/* Text - Left side */}
-              <div className="lg:col-span-5 lg:pr-8">
-                <h1 className="font-[var(--font-classic)] text-[2.75rem] md:text-[3.5rem] lg:text-[4rem] font-light text-[var(--ink)] leading-[1.1] tracking-tight">
-                  Psychotherapy for <em className="text-[var(--gold)]">neurodivergent</em> adults
+              <div className="lg:col-span-7">
+                <h1 className="font-[var(--font-classic)] text-[clamp(1.75rem,8.4vw,3.25rem)] xl:text-[3.625rem] font-light text-[var(--ink)] leading-[1.1] tracking-tight">
+                  <span className="block">Psychotherapy for</span>{" "}
+                  <span className="block">
+                    <em className="text-[var(--gold)]">neurodivergent</em> adults
+                  </span>
                 </h1>
                 <p className="mt-6 font-serif text-2xl text-[var(--ink)] leading-snug">
                   Support with the process of change.
@@ -35,8 +38,8 @@ export default function HomePage() {
               </div>
 
               {/* Image - Right side, larger */}
-              <div className="lg:col-span-7 lg:pl-8">
-                <div className="relative max-w-md mx-auto lg:max-w-none lg:mx-0 lg:mt-16 lg:scale-[0.69] lg:origin-top border-[7.5px] border-[var(--gold)] p-2 bg-white shadow-xl lg:-mb-32">
+              <div className="lg:col-span-5">
+                <div className="relative max-w-md mx-auto lg:max-w-[410px] lg:mr-0 border-[5px] border-[var(--gold)] bg-white shadow-xl">
                   <div className="aspect-[4/5] lg:aspect-[3/4] overflow-hidden bg-[var(--sage-muted)]">
                     <Image
                       src="/images/headshot-original.jpg"
