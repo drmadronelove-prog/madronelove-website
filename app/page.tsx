@@ -26,7 +26,7 @@ export default function HomePage() {
                 <p className="mt-6 font-serif text-2xl text-[var(--ink)] leading-snug">
                   Support with the process of change.
                 </p>
-                <p className="mt-4 text-lg text-[var(--ink-light)] leading-relaxed">
+                <p className="mt-4 max-w-md text-balance text-lg text-[var(--ink-light)] leading-relaxed">
                   In Berkeley, minutes from Oakland, and by telehealth throughout California.
                 </p>
                 <Link
